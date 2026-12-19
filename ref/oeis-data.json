@@ -1,0 +1,11 @@
+{
+  "A306951": { "what": "Number of weird numbers below 10^n (n >= 1)", "offset": 1, "data": [0,1,2,7,204,1765,15554,173709,1756426,17270452,172559761] },
+  "A302992": { "what": "Number of abundant numbers < 10^n (n >= 1)", "offset": 1, "data": [0,21,245,2487,24794,247544,2476736,24760667,247610954,2476238920,24761949212] },
+  "A002975-comment": { "what": "Primitive weird numbers < 10^n (comment, R. G. Wilson v, 2017)", "offset": 1, "data": [0,1,2,7,13,24,48,85,152,276,499,881] },
+  "A258882-comment": { "what": "Primitive weird numbers 2^k*p*q < 10^n (comment)", "offset": 1, "data": [0,1,2,5,9,15,35,61,114,204,380,696,1703,3548,6726,13137] },
+  "A258250-comment": { "what": "Primitive weird numbers with abundance a power of 2, < 10^n (comment)", "offset": 1, "data": [0,1,2,6,11,15,20,32,38,48,65] },
+  "A002975-mod4": { "what": "Primitive weird numbers == 2 (mod 4) (comment, R. G. Wilson v, 2015)", "data": [70,4030,5830,4199030,1550860550,66072609790] },
+  "A002975-misprint": { "what": "a(21) = 539744, misprinted as 539774 in Benkoski & Erdos (comment, C. R. Greathouse IV)", "data": [539744, 539774] },
+  "A006037-odd": { "what": "No odd weird numbers < 10^17 (Hearn 2005) / < 1.8*10^19 (Fang 2013)", "data": [] },
+  "A002975-hasler": { "what": "It appears that a weird number is primitive iff, divided by its largest prime factor, it is not weird (M. F. Hasler, 2014)", "data": [] }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "weird-numbers",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Weird numbers (abundant but not pseudoperfect): a complement-trick subset-sum test, a segmented sieve census of every n < 2^36, and the OEIS tables rechecked. TypeScript, no runtime deps.",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "census": "node tools/census.mts",
+    "verify": "node tools/verify.mts"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.1",
+    "typescript": "^5.6.3",
+    "vite": "^5.4.11",
+    "vitest": "^2.1.5"
+  },
+  "license": "MIT"
+}

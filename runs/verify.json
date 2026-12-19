@@ -1,0 +1,190 @@
+{
+ "K": 36,
+ "checks": [
+  {
+   "id": "A275487",
+   "what": "Number of weird numbers less than 2^n",
+   "ok": true,
+   "detail": "all 37 rows match, n = 0 … 36: 118,528,637 below 2^36"
+  },
+  {
+   "id": "A306951",
+   "what": "Number of weird numbers below 10^n",
+   "ok": true,
+   "detail": "all 10 terms to 10^10 match (17,270,452)"
+  },
+  {
+   "id": "A006037",
+   "what": "Weird numbers, b-file (10,000 terms)",
+   "ok": true,
+   "detail": "all 10,000 terms match, up to 6,527,570"
+  },
+  {
+   "id": "A002975",
+   "what": "Primitive weird numbers, b-file terms below 2^36",
+   "ok": true,
+   "detail": "all 483 terms below 2^36 match (b-file has 1161 up to 1,590,817,681,408)"
+  },
+  {
+   "id": "A002975 counts",
+   "what": "Primitive weird numbers < 10^n (comment, R. G. Wilson v, 2017)",
+   "ok": true,
+   "detail": "all 10 counts to 10^10 match (276)"
+  },
+  {
+   "id": "A258882",
+   "what": "Primitive weird numbers of the form 2^k·p·q, b-file (15384 terms)",
+   "ok": true,
+   "detail": "all 366 terms below 2^36 match"
+  },
+  {
+   "id": "A258883",
+   "what": "Primitive weird numbers of the form 2^k·p·q·r, b-file (121 terms)",
+   "ok": true,
+   "detail": "all 61 terms below 2^36 match"
+  },
+  {
+   "id": "A258884",
+   "what": "Primitive weird numbers of the form 2^k·p·q·r·s, b-file (24 terms, up to 9,843,119,884)",
+   "ok": true,
+   "detail": "all 24 terms below 9,843,119,885 match; the census adds 28 more between the b-file's end and 2^36 (11,097,907,192, 12,985,220,152, 23,941,578,736, …)"
+  },
+  {
+   "id": "A258882 counts",
+   "what": "Primitive weird numbers 2^k*p*q < 10^n (comment)",
+   "ok": false,
+   "detail": "the census agrees up to 10^9, then gives 10^10: 203 vs 204 (comment). The b-file also has 203 terms below 10^10, and the comment stays one ahead of it from there on (comment vs b-file at 10^10…10^16: 204 vs 203, 380 vs 379, 696 vs 695, 1,703 vs 1,702, 3,548 vs 3,547, 6,726 vs 6,725, 13,137 vs 13,136)"
+  },
+  {
+   "id": "A258401",
+   "what": "Primitive weird numbers not of the form 2^k·p·q, b-file terms below 2^36",
+   "ok": true,
+   "detail": "all 117 match: A002975 = A258882 ∪ A258401 below 2^36"
+  },
+  {
+   "id": "A258250",
+   "what": "Primitive weird numbers whose abundance is a power of 2, b-file terms below 2^36",
+   "ok": true,
+   "detail": "all 61 match"
+  },
+  {
+   "id": "A258250 counts",
+   "what": "Primitive weird numbers with abundance a power of 2, < 10^n (comment)",
+   "ok": true,
+   "detail": "all 10 counts to 10^10 match"
+  },
+  {
+   "id": "A002975 mod 4",
+   "what": "Primitive weird numbers == 2 (mod 4) (comment, R. G. Wilson v, 2015)",
+   "ok": true,
+   "detail": "exactly these 6 below 2^36: 70, 4,030, 5,830, 4,199,030, 1,550,860,550, 66,072,609,790"
+  },
+  {
+   "id": "Benkoski–Erdős misprint",
+   "what": "a(21) = 539744, misprinted as 539774 in Benkoski & Erdos (comment, C. R. Greathouse IV)",
+   "ok": true,
+   "detail": "539,744 is primitive weird; 539,774 is deficient (σ = 809,664)"
+  },
+  {
+   "id": "A302992",
+   "what": "Number of abundant numbers < 10^n (n >= 1)",
+   "ok": true,
+   "detail": "all 10 terms to 10^10 match (2,476,238,920); 17,016,301,975 abundant below 2^36"
+  },
+  {
+   "id": "no odd weird numbers",
+   "what": "No odd weird numbers < 10^17 (Hearn 2005) / < 1.8*10^19 (Fang 2013)",
+   "ok": true,
+   "detail": "none below 2^36 either: all 140,865,826 odd abundant numbers there are pseudoperfect (a much weaker range; consistent)"
+  },
+  {
+   "id": "A006036",
+   "what": "Primitive pseudoperfect numbers, b-file (10,000 terms)",
+   "ok": true,
+   "detail": "all 10,000 match, up to 8,375,325"
+  },
+  {
+   "id": "Hasler’s criterion",
+   "what": "It appears that a weird number is primitive iff, divided by its largest prime factor, it is not weird (M. F. Hasler, 2014)",
+   "ok": true,
+   "detail": "holds for all 118,528,637 weird numbers below 2^36"
+  }
+ ],
+ "extensions": {
+  "A258884": [
+   11097907192,
+   12985220152,
+   23941578736,
+   31574500724,
+   34089432988,
+   34316567948,
+   34556234492,
+   34587563452,
+   34728543772,
+   34869524092,
+   35075512004,
+   35391151276,
+   36291075652,
+   36518210612,
+   36638043884,
+   36669372844,
+   36810353164,
+   37439282036,
+   38036098724,
+   38059595444,
+   38069777356,
+   38076826372,
+   38080742492,
+   38087791508,
+   38097190196,
+   38318059364,
+   40412908264,
+   41925910456
+  ]
+ },
+ "ok": 17,
+ "total": 18,
+ "totals": {
+  "abundant": 17016301975,
+  "crossed": 16860835596,
+  "tested": 155466379,
+  "dfs": 155466379,
+  "split": 0,
+  "bitset": 0,
+  "weird": 118528637,
+  "primitive": 483,
+  "oddAbundant": 140865826,
+  "oddWeird": 0
+ },
+ "hasler": {
+  "primitiveButQuotientWeird": 0,
+  "nonPrimitiveButQuotientNotWeird": 0,
+  "examples": []
+ },
+ "maxNodes": 1834,
+ "maxNodesN": 66743386496,
+ "maxNodesWeird": 251,
+ "maxNodesWeirdN": 31574500724,
+ "minAbund": 4,
+ "minAbundN": 70,
+ "v2Hist": {
+  "1": 108377408,
+  "2": 7455609,
+  "3": 2499618,
+  "4": 179687,
+  "5": 15962,
+  "6": 30,
+  "7": 29,
+  "8": 53,
+  "9": 113,
+  "10": 128
+ },
+ "omegaHist": {
+  "3": 372,
+  "4": 57410642,
+  "5": 57518984,
+  "6": 3598639
+ },
+ "weirdAbundancePow2": 63,
+ "seconds": 3835.883228209
+}

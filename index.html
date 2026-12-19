@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weird numbers: every n below 2^36 classified, and the OEIS counts rechecked</title>
+    <meta
+      name="description"
+      content="70 is abundant (its divisors add up to 74) yet no set of them adds up to 70: a weird number. A subset-sum test that only has to hit the abundance σ(n) − 2n, a segmented sieve over every n below 2^36, and the OEIS tables of weird and primitive weird numbers rechecked."
+    />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23141518'/%3E%3Ctext x='16' y='22' font-family='monospace' font-size='14' font-weight='700' text-anchor='middle' fill='%23e76624'%3E70%3C/text%3E%3C/svg%3E"
+    />
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1>Weird numbers <span>70 = ?</span></h1>
+        <p class="sub">
+          The proper divisors of 70 are 1, 2, 5, 7, 10, 14 and 35. They add up to <b>74</b>, more than 70, so 70 is
+          <b>abundant</b>. Yet no selection of them adds up to exactly 70. Numbers like that are called <b>weird</b>.
+          Nobody knows whether an odd one exists.
+        </p>
+        <p class="sub">
+          You don't need to hit 70 itself: picking divisors that sum to n is the same as leaving out divisors that sum to
+          <b>σ(n) − 2n</b>, the <b>abundance</b>. For 70 that is 4, and no subset of {1, 2} makes 4.
+        </p>
+        <p class="sub" id="lede"></p>
+      </header>
+
+      <div id="wrap">
+        <div class="stage">
+          <h3>test a number <span class="dim">— in a Web Worker</span></h3>
+          <div class="panel">
+            <div class="controls">
+              <input id="num" value="70" spellcheck="false" aria-label="n" />
+              <button id="go" class="primary">Test</button>
+              <div class="chips" id="chips"></div>
+            </div>
+            <div id="out"></div>
+          </div>
+
+          <h3>how common they are <span class="dim">— share of n &lt; 2<sup>k</sup> that are weird</span></h3>
+          <div class="panel">
+            <canvas id="chart" width="1280" height="420" aria-label="share of weird numbers below 2^k"></canvas>
+            <div class="tip" id="tip" hidden></div>
+            <p class="small dim" id="chartNote"></p>
+          </div>
+
+          <h3>scan here <span class="dim">— the census engine, run on a window you pick</span></h3>
+          <div class="panel">
+            <div class="controls">
+              <label class="sel">from <input id="scanLo" value="1" spellcheck="false" style="width: 16ch" /></label>
+              <label class="sel">width <select id="scanW"></select></label>
+              <button id="scan" class="primary">Scan</button>
+            </div>
+            <progress id="prog" value="0" max="1" hidden></progress>
+            <div id="scanOut" class="dim small">
+              σ(n) comes from a segmented sieve, multiples of known pseudoperfect numbers are crossed out (a multiple of a
+              pseudoperfect number is pseudoperfect), and only the abundant survivors get the subset-sum test.
+            </div>
+            <div id="scanList" class="scanlist"></div>
+          </div>
+        </div>
+
+        <div class="side">
+          <h3>weird numbers below 2<sup>k</sup> <span class="dim">— A275487</span></h3>
+          <div class="panel"><div class="scroll"><table id="pow2"></table></div></div>
+          <h3>below 10<sup>k</sup></h3>
+          <div class="panel"><div class="scroll"><table id="pow10"></table></div></div>
+          <h3>primitive weird numbers <span class="dim">— A002975</span></h3>
+          <div class="panel"><div class="scroll"><table id="prims"></table></div></div>
+          <h3>rechecked <span class="dim">— OEIS and published claims</span></h3>
+          <div class="panel"><div id="checks" class="scroll"></div></div>
+        </div>
+      </div>
+
+      <footer>
+        Source, engine and data:
+        <a href="https://github.com/sen-ltd/weird-numbers">github.com/sen-ltd/weird-numbers</a> · MIT · SEN LLC
+      </footer>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
