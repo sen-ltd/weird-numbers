@@ -81,3 +81,10 @@ node tools/verify.mts 36     # recheck against ref/ (OEIS b-files and comments)
 ## License
 
 MIT © 2026 SEN LLC
+
+<!-- sen-publish:links -->
+## Links
+
+- 🌐 Demo: https://sen.ltd/portfolio/weird-numbers/
+- 📝 記事: https://qiita.com/sen-ltd/items/76f2e74658d2f47d4e8a
+<!-- /sen-publish:links -->
